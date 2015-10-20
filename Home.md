@@ -175,6 +175,8 @@ it is strongly recomended to stick to this compiler.
    For compiling, simply run the "compile.sh" script from the main directory. The script creates the 
 "./pt_XSF/bin" and "./pt_XSF/output" directories (if they do not exist), compiles and links all the modules in "./pt_XSF/source" and moves the executables to "./pt_XSF/bin". Make sure to specify the source
 path for the ifort compiler. Moreover, you might need to edit the makefile to specify paths for the lapack and blas libraries.
+  
+   For cleaning, type make clean in "./pt_XSF/source/".
 
 
 # Running

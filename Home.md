@@ -321,7 +321,39 @@ pt_runner.sh
 
 
 # Output
-   
+  After each run, a file is generated for every value of L/a considered and stored in the "./pt_XSF/output/" directory (unless otherwise specified in the input file). Each output file is named after the size L/a considered. For example, if one does a calculation for L/a in [4,6,8], then the following files will be generated in "./pt_XSF/output/": "4.dat", "6.dat", "8.dat".
+
+  The contents of the output file should be self-explanatory. The first lines contain a list with the parameters of the calculation. Following this list there is a table with 4 columns. The first column contains the name of the diagram being computed. The first row contains the tree-level diagram. The last for rows contain the sum of all 1-loop diagrams followed by the contribution of the counterterms, respectivelly. The second column contains the value of x_0 at which the correlations are evaluated. The third and fourth columns contain the values of the real and imaginary parts of the correlation functions, respectivelly. For illustration, lets consider an example:
+
+ lat_size=           6                  
+ m0=  0.000000000000000E+000
+ csw=   1.00000000000000     
+ ds=  0.500000000000000     
+ zf=   1.00000000000000     
+ theta=  0.000000000000000E+000
+ G_action=           1
+ lambda_gf=   1.00000000000000     
+ 
+ gPud_0:           3   3.00000000000000       0.000000000000000E+000
+ gPud_1a:           3 -0.358497801794557       0.000000000000000E+000
+ gPud_1a:           3 -0.358497801794557       0.000000000000000E+000
+ gPud_2:           3  1.972533245090278E-002 -5.702292568222140E-023
+ gPud_3a:           3  1.668227919483670E-002  1.606553620516275E-018
+ gPud_3b:           3  1.668227919483670E-002 -1.657015786579462E-018
+ gPud_4a:           3  3.825815762196939E-002 -9.561874019489998E-022
+ gPud_4b:           3  3.825815762196939E-002  1.452857178732438E-021
+ gPud_5a:           3 -0.133162110478905       3.262797847157493E-018
+ gPud_5b:           3 -0.133162110478905      -3.024094579145256E-018
+ gPud_6a:           3 -0.908702695617134       0.000000000000000E+000
+ gPud_6b:           3 -0.908702695617134       0.000000000000000E+000
+ gPud_7:           3  0.865531121589484      -6.174021376279632E-019
+ gPud_1loop:           3  -1.80558788810719      -4.287213888278120E-019
+ gPud_dm:           3  -6.00000000000000       0.000000000000000E+000
+ gPud_zf:           3  0.000000000000000E+000  0.000000000000000E+000
+ gPud_ds:           3  0.000000000000000E+000  0.000000000000000E+000
+
+    
+
 
 # Contact
 

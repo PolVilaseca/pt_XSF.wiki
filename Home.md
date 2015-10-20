@@ -192,6 +192,16 @@ and "./pt_XSF/sizelist".
         - OMP_NUM_THREADS : the number of threads for the omp process.
         - OMP_STACKSIZE : the stacksize for the omp job.
 
+        For choosing the lattice sizes, you can either specify to loop over the range of L/a 
+        specified in the script, or in the range of L/a contained in the file "./pt_XSF/sizelist".
+        To choose, just comment or uncomment one of the following lines
+
+         #for size in `cat sizelist`
+         for size in {6..48..2}
+
+ 
+
+
         If you want the results to be printed on screen rather than in a file, 
         uncomment the line
                            time ./pt_simple.out

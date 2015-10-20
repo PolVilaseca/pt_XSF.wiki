@@ -325,6 +325,7 @@ pt_runner.sh
 
   The contents of the output file should be self-explanatory. The first lines contain a list with the parameters of the calculation. Following this list there is a table with 4 columns. The first column contains the name of the diagram being computed. The first row contains the tree-level diagram. The last for rows contain the sum of all 1-loop diagrams followed by the contribution of the counterterms, respectivelly. The second column contains the value of x_0 at which the correlations are evaluated. The third and fourth columns contain the values of the real and imaginary parts of the correlation functions, respectivelly. For illustration, lets consider an example:
 
+    *
  lat_size=           6                  
  m0=  0.000000000000000E+000
  csw=   1.00000000000000     
